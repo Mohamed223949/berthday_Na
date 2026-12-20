@@ -1,0 +1,35 @@
+.star-rating {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.stars {
+  display: flex;
+  gap: 8px;
+}
+
+.star {
+  font-size: 36px;
+  color: #ddd;
+  cursor: pointer;
+  transition: transform 0.1s, color 0.1s;
+  user-select: none;
+  line-height: 1;
+}
+
+.star.lit {
+  color: #E8A020;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.star-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  min-height: 18px;
+  font-weight: 500;
+}

@@ -1,0 +1,10 @@
+{
+  "name": "nadya-birthday",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "images": "node --env-file=.env generate-card-images.js"
+  },
+  "engines": { "node": ">=20.6" }
+}
